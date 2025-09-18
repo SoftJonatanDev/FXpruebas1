@@ -1,0 +1,14 @@
+.button-celeste {
+    -fx-background-color: #87CEFA;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+}
+
+.button-celeste:hover {
+    -fx-effect: dropshadow(gaussian, #00BFFF, 10, 0.5, 0, 0);
+}
+
+.button-celeste:pressed {
+    -fx-effect: dropshadow(gaussian, #1E90FF, 15, 0.5, 0, 0);
+}
+
